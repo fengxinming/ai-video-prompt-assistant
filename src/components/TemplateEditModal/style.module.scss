@@ -1,0 +1,20 @@
+.modalForm {
+  margin-top: $spacing-md;
+}
+
+.contentSection {
+  margin-bottom: $spacing-md;
+}
+
+.contentLabel {
+  margin-bottom: $spacing-sm;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  transition: color $transition-normal;
+}
+
+.contentTextarea {
+  font-family: $font-family-mono;
+  font-size: 13px;
+}

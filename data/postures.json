@@ -1,0 +1,207 @@
+[
+  {
+    "name": "昂首挺胸",
+    "description": "下巴微抬，胸膛挺起，整个人立如松柏，气场外放",
+    "categories": ["standing"]
+  },
+  {
+    "name": "斜倚而立",
+    "description": "身体侧倾倚在墙边或门框上，一条腿微曲，满不在乎",
+    "categories": ["standing"]
+  },
+  {
+    "name": "负手而立",
+    "description": "双手背在身后，脊背挺直，目光远眺，气度不凡",
+    "categories": ["standing"]
+  },
+  {
+    "name": "叉腰而立",
+    "description": "双脚自然分开，双手叉在腰间，给人一种不好惹的架势",
+    "categories": ["standing"]
+  },
+  {
+    "name": "负剑而立",
+    "description": "身背长剑，双脚自然分开，脊梁笔直如松，眺望远方的侠客站姿",
+    "categories": ["standing"]
+  },
+  {
+    "name": "扶风而立",
+    "description": "身姿轻盈站在风中，衣袂与发丝随风轻扬，如柳絮般柔美",
+    "categories": ["standing"]
+  },
+  {
+    "name": "翩然独立",
+    "description": "静静立在月光下或花前，身形如画中人，幽静而不真实",
+    "categories": ["standing"]
+  },
+  {
+    "name": "凭栏而立",
+    "description": "一只手轻搭栏杆，身体微倾出栏外，眼神飘向天际尽处",
+    "categories": ["standing"]
+  },
+  {
+    "name": "正襟危坐",
+    "description": "腰背挺直坐在椅子上，双手自然放膝盖，不偏不倚",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "霸气倚座",
+    "description": "身体向后深陷座椅，一条胳膊搭在椅背上，掌控全场的姿态",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "翘腿而坐",
+    "description": "二郎腿翘起，身体略后仰，一只手指轻敲扶手",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "盘膝而坐",
+    "description": "双腿盘起端坐于蒲团或石上，双手自然放于膝上，如老僧入定般沉稳",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "倚栏而坐",
+    "description": "身体轻靠在栏杆或美人靠上，一只手托腮，出神地望着远方",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "凭几而坐",
+    "description": "侧身坐在矮几旁，一只手慵懒地搭在几上，姿态闲适而优雅",
+    "categories": ["sitting"]
+  },
+  {
+    "name": "缓步而行",
+    "description": "不紧不慢的步伐，每一步沉稳有力，像丈量地面一般",
+    "categories": ["walking"]
+  },
+  {
+    "name": "龙行虎步",
+    "description": "阔步向前，步伐大而有力，两臂自然甩开，气势如虹",
+    "categories": ["walking"]
+  },
+  {
+    "name": "踉跄而行",
+    "description": "步伐不稳左右摇摆，像是酒醉或受伤后的摇晃前行",
+    "categories": ["walking"]
+  },
+  {
+    "name": "飘然而行",
+    "description": "步伐轻盈如踩着云朵，裙带飘飘衣袂翻飞，像画中仙走出来一般",
+    "categories": ["walking"]
+  },
+  {
+    "name": "踏雪无痕",
+    "description": "脚步轻到了极致，走在雪地或落叶上几乎不会留下任何印子",
+    "categories": ["walking"]
+  },
+  {
+    "name": "碎步轻移",
+    "description": "女子双手交叠腹前，迈着细碎的小步，身姿摇曳步步生莲",
+    "categories": ["walking"]
+  },
+  {
+    "name": "凌波微步",
+    "description": "脚步在水面或狭窄处连点带跃，身形轻灵如燕，翩若惊鸿",
+    "categories": ["walking"]
+  },
+  {
+    "name": "转身离去",
+    "description": "干脆利落地转身，衣摆随风微扬，头也不回地走远",
+    "categories": ["turning"]
+  },
+  {
+    "name": "蓦然回首",
+    "description": "忽然停下脚步，缓缓转过头，眼神含着千言万语",
+    "categories": ["turning"]
+  },
+  {
+    "name": "侧身避开",
+    "description": "身体微侧，肩膀一缩，做出回避或防御的姿态",
+    "categories": ["turning"]
+  },
+  {
+    "name": "拂袖而去",
+    "description": "长袖一甩划出一道弧线，裙摆旋开，转身头也不回地远去，决绝又潇洒",
+    "categories": ["turning"]
+  },
+  {
+    "name": "裙袂回旋",
+    "description": "转身时纱裙旋转铺开如花绽放，发丝随之飞扬，美得不可方物",
+    "categories": ["turning"]
+  },
+  {
+    "name": "双手插兜",
+    "description": "两手插在裤兜里，肩膀微微耸起，走路带风",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "挥手致意",
+    "description": "抬起手臂轻轻一挥，动作随意但不失体面",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "单手扶额",
+    "description": "一只手撑着额头，身体前倾，心事重重或无言以对",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "双手抱胸",
+    "description": "双臂交叉抱在胸前，身体微后仰，防御或审视的姿态",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "拱手抱拳",
+    "description": "双手抱拳举到胸前，微微颔首，不卑不亢的江湖礼节",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "兰花指",
+    "description": "中指与拇指相捻，其余三指自然舒展上翘，柔美典雅的手势",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "提剑在手",
+    "description": "手握剑柄，剑尖随意指向地面，虎口收紧，气息沉稳蓄势待发",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "轻挽水袖",
+    "description": "纤纤玉指捏住长袖边缘，轻轻一挽一甩，柔中带刚的身段功夫",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "抚琴而指",
+    "description": "指尖轻按琴弦，手腕微沉，一曲未弹就已有万种风情在指间流转",
+    "categories": ["hand-gesture"]
+  },
+  {
+    "name": "俯身低语",
+    "description": "身体前倾弯下腰，将头靠近对方耳边，压低声音说话",
+    "categories": ["body-posture"]
+  },
+  {
+    "name": "昂然不动",
+    "description": "整个人如石雕般立定不动，任凭周围风云变幻，八风不动",
+    "categories": ["body-posture"]
+  },
+  {
+    "name": "瘫坐在地",
+    "description": "失去力气般跌坐在地，后背弓起，头发散乱，无力感十足",
+    "categories": ["body-posture"]
+  },
+  {
+    "name": "玉体微倾",
+    "description": "身体微微前倾，腰肢柔软似柳，尽显女子的柔情和克制",
+    "categories": ["body-posture"]
+  },
+  {
+    "name": "虎躯一震",
+    "description": "全身一震衣袍鼓荡，内力激荡之下周身散发出无形的威压",
+    "categories": ["body-posture"]
+  },
+  {
+    "name": "飘然若仙",
+    "description": "宽袍大袖在风中飘扬，衣带当风，整个人仿佛随时会乘风而去",
+    "categories": ["body-posture"]
+  }
+]

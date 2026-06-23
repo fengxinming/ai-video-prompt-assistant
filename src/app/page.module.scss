@@ -1,0 +1,77 @@
+.homePage {
+  min-height: 100vh;
+  background-color: var(--color-bg-secondary);
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 24px 0;
+}
+
+.editorCard {
+  background-color: var(--color-bg-card);
+  border-radius: $radius-2xl;
+  border: 1px solid var(--color-border);
+  box-shadow: $shadow-md;
+  overflow: hidden;
+  transition: background-color $transition-normal, border-color $transition-normal;
+}
+
+.editorHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.editorTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.editorBody {
+  padding: 24px;
+}
+
+.spaceY4 {
+  >*+* {
+    margin-top: 16px;
+  }
+}
+
+.pt6 {
+  padding-top: 24px;
+}
+
+.borderT {
+  border-top: 1px solid var(--color-border);
+}
+
+.borderGray100 {
+  border-top-color: $color-gray-100;
+}
+
+.mb6 {
+  margin-bottom: 24px;
+}
+
+.footer {
+  background-color: $color-gray-900;
+  color: $color-gray-400;
+  padding: 48px 0;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footerCopyright {
+  font-size: 14px;
+  text-align: right;
+  flex: 1;
+}

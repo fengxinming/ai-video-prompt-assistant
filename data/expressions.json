@@ -1,0 +1,237 @@
+[
+  {
+    "name": "温柔似水",
+    "description": "眼角含笑，眉梢柔和，嘴角轻抿带着暖意，如沐春风",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "含情脉脉",
+    "description": "眼睛微润有光，长睫毛轻轻颤动，深情又含蓄",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "和蔼可亲",
+    "description": "额头舒展，眼睛慈祥含笑，嘴唇自然微启",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "温婉贤淑",
+    "description": "眉目清秀柔和，嘴角始终噙着淡淡的安然，举手投足间全是大家闺秀的端庄温良",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "大家闺秀",
+    "description": "面容恬静安详，眼波不惊不乱，神情中自带一种书香门第的从容气度",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "不羁洒脱",
+    "description": "眼波流转间带着潇洒，嘴角歪歪一翘，满不在乎的模样",
+    "categories": ["wild"]
+  },
+  {
+    "name": "玩世不恭",
+    "description": "挑眉斜眼，嘴角挂着一丝玩味的笑，吊儿郎当",
+    "categories": ["wild"]
+  },
+  {
+    "name": "浪子回头",
+    "description": "眼神从张狂转为沉淀，表情里透出历经沧桑后的看透",
+    "categories": ["wild"]
+  },
+  {
+    "name": "放浪形骸",
+    "description": "衣襟半敞，头发披散，眼神放肆不拘，浑身散发着不受礼法约束的野性",
+    "categories": ["wild"]
+  },
+  {
+    "name": "狂放不羁",
+    "description": "目光如电，眉宇间英气逼人，嘴角挂着不屑世俗的弧度，一派我行我素",
+    "categories": ["wild"]
+  },
+  {
+    "name": "沧桑厚重",
+    "description": "脸部线条硬朗，眼神深邃，眉间浅浅一道竖纹，满是故事",
+    "categories": ["weathered"]
+  },
+  {
+    "name": "饱经风霜",
+    "description": "皮肤偏暗，眼窝深陷，嘴角线条坚定但透着疲惫",
+    "categories": ["weathered"]
+  },
+  {
+    "name": "沉默如山",
+    "description": "面部肌肉纹丝不动，眼神看着远方，嘴巴闭得紧紧的",
+    "categories": ["weathered"]
+  },
+  {
+    "name": "风尘仆仆",
+    "description": "发丝凌乱沾着尘沙，脸色被风吹日晒得暗沉，但眼神里藏着一股韧劲",
+    "categories": ["weathered"]
+  },
+  {
+    "name": "忧郁深邃",
+    "description": "眉头轻蹙但不紧绷，眼神拉得很远，嘴唇微抿",
+    "categories": ["melancholy"]
+  },
+  {
+    "name": "心事重重",
+    "description": "目光飘忽不定，嘴角轻颤但不说话，脸部紧绷却松弛不了",
+    "categories": ["melancholy"]
+  },
+  {
+    "name": "楚楚可怜",
+    "description": "眼睛水汪汪，眉梢下垂，嘴角微颤，让人心生怜悯",
+    "categories": ["melancholy"]
+  },
+  {
+    "name": "妩媚动人",
+    "description": "眼波流转如丝，唇微启半含笑，头轻侧，风情万种",
+    "categories": ["charming"]
+  },
+  {
+    "name": "风情万种",
+    "description": "眼神慵懒而迷离，嘴角带笑，每个微表情都是勾人的弧度",
+    "categories": ["charming"]
+  },
+  {
+    "name": "明眸善睐",
+    "description": "眼睛明亮有神采，睫毛轻颤，眼神灵活流转间勾人心魄",
+    "categories": ["charming"]
+  },
+  {
+    "name": "娇柔婀娜",
+    "description": "眼如秋水，眉似远山，嘴角含笑却不过分，整个人透着江南女子的柔媚风情",
+    "categories": ["charming"]
+  },
+  {
+    "name": "气势逼人",
+    "description": "目光如炬，面部肌肉紧绷有力，下巴微收，不怒自威",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "不苟言笑",
+    "description": "面部肌肉完全收紧，眼睛平视前方，双唇紧闭成一线",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "大气沉稳",
+    "description": "面沉如水，目光坚定而稳重，整个人如山岳般不可撼动",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "母仪天下",
+    "description": "面容庄重而不失慈悲，眼神宽和地俯视众生，嘴角含着隐隐的威严与慈爱",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "神采奕奕",
+    "description": "眼睛锃亮有神，脸上铺满自信的光芒，嘴角自然上扬",
+    "categories": ["confident"]
+  },
+  {
+    "name": "气宇轩昂",
+    "description": "面貌清朗开阔，眼神明亮坚定，整个面部神采飞扬",
+    "categories": ["confident"]
+  },
+  {
+    "name": "气场全开",
+    "description": "目视前方毫不躲闪，面部线条分明，一股掌控全场的自信",
+    "categories": ["confident"]
+  },
+  {
+    "name": "含羞带怯",
+    "description": "头微微低垂，眼波躲闪流转，双颊飞起两片红晕，想抬头看又不敢看",
+    "categories": ["shy"]
+  },
+  {
+    "name": "欲语还休",
+    "description": "嘴唇轻启又合上，眼神闪烁不定，纤纤玉指绞着衣角，话到嘴边又咽了回去",
+    "categories": ["shy"]
+  },
+  {
+    "name": "面若桃花",
+    "description": "脸颊绯红如三月桃花，眼眸含水波光潋滟，嘴角噙着一丝羞赧的浅笑",
+    "categories": ["shy"]
+  },
+  {
+    "name": "低眉顺眼",
+    "description": "眼睑低垂遮住了眸子，睫毛在脸颊上投下淡淡的影，温顺怯怯如小鹿",
+    "categories": ["shy"]
+  },
+  {
+    "name": "娇嗔满面",
+    "description": "嘴巴微微噘起，眉头轻蹙，眼神里是藏不住的撒娇和绵绵爱意",
+    "categories": ["shy"]
+  },
+  {
+    "name": "半推半就",
+    "description": "嘴上说着不要，眼波却在流转，身体欲拒还迎地扭开，每个动作比答应还要动人",
+    "categories": ["shy"]
+  },
+  {
+    "name": "柔若无骨",
+    "description": "眉眼间全是娇弱之态，身子轻倚栏杆或桌案，整个人如一株柔柳般惹人怜惜",
+    "categories": ["shy"]
+  },
+  {
+    "name": "飞扬跋扈",
+    "description": "下巴扬得老高，眼角斜乜众人，嘴角一边高翘，整个人散发着舍我其谁的嚣张气焰",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "趾高气扬",
+    "description": "走路时鼻孔朝天，眼睛半睁半闭俯视旁人，一副不屑与凡人为伍的样子",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "不可一世",
+    "description": "面孔紧绷，眼神凌厉扫视全场，眉宇间满是天下第一的自负和狂傲",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "盛气凌人",
+    "description": "身体前倾逼近对方，眼睛直直地盯着不放，嘴角带着轻蔑的笑意步步施压",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "颐指气使",
+    "description": "眉头微皱眼神不耐，下巴朝人一抬，嘴角下撇，仿佛天下人都该听其号令",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "唯我独尊",
+    "description": "端坐高位，目光冷冷扫过阶下众人，眉梢眼角每一寸都在宣告：这里我说了算",
+    "categories": ["arrogant"]
+  },
+  {
+    "name": "风流倜傥",
+    "description": "眉目疏朗俊秀，眼波含笑多情，嘴角总挂着一抹若有若无的轻佻微笑",
+    "categories": ["romantic"]
+  },
+  {
+    "name": "玉树临风",
+    "description": "身形挺拔如松，五官俊朗分明，眼神清澈明亮，站在风中衣袂飘飘如玉树生辉",
+    "categories": ["romantic"]
+  },
+  {
+    "name": "潇洒不羁",
+    "description": "发丝随意飘散肩头，眼神慵懒不羁，嘴角歪歪翘起，举手投足间全是江湖浪子的风流",
+    "categories": ["romantic"]
+  },
+  {
+    "name": "风度翩翩",
+    "description": "谈笑间眼神含笑含蓄有度，举手投足优雅得体，如沐春风般的公子气质",
+    "categories": ["romantic"]
+  },
+  {
+    "name": "翩翩浊世",
+    "description": "一袭白衣胜雪不染纤尘，眉目清朗温润，笑时不失斯文，不笑时有读书人的傲骨",
+    "categories": ["romantic"]
+  },
+  {
+    "name": "英姿飒爽",
+    "description": "长剑在手，眉宇间英气勃发，眼神明亮果决，女儿身却有不输男儿的豪情",
+    "categories": ["romantic"]
+  }
+]

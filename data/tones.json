@@ -1,0 +1,197 @@
+[
+  {
+    "name": "语重心长",
+    "description": "语速缓慢，字字清晰，每句话都像斟酌过才说出口",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "温声细语",
+    "description": "声音轻柔，音量不大不小，像春风拂过耳畔",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "和颜悦色",
+    "description": "语气轻松随和，带着笑意，让人听了就放下防备",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "温润如玉",
+    "description": "声线柔和清朗，语速不急不缓，像玉石相击般悦耳，谦谦君子之风",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "轻言细语",
+    "description": "音如蚊蚋轻得恰到好处，吐字温柔得像在哄婴儿入眠",
+    "categories": ["gentle"]
+  },
+  {
+    "name": "一字一顿",
+    "description": "每个字都咬得很重，停顿分明，一字一弹，杀气四溢",
+    "categories": ["cold"]
+  },
+  {
+    "name": "慢悠悠挑衅",
+    "description": "语速极慢，每个字末尾拖一点长音，眼里满是轻蔑",
+    "categories": ["cold"]
+  },
+  {
+    "name": "压低声音威胁",
+    "description": "凑到对方耳边，声音低到只剩气声，但每一个字都让人背脊发凉",
+    "categories": ["cold"]
+  },
+  {
+    "name": "冷冷的嘲讽",
+    "description": "嘴角挂着笑，语调上扬却不带任何温度，刀刀扎心",
+    "categories": ["cold"]
+  },
+  {
+    "name": "冷若冰霜",
+    "description": "声线没有任何起伏，每个字都像冰块掉在地上，不带丝毫人情味",
+    "categories": ["cold"]
+  },
+  {
+    "name": "哽咽倾诉",
+    "description": "声音断断续续，喉头滚动，说半句就要停顿一下深呼吸",
+    "categories": ["affectionate"]
+  },
+  {
+    "name": "低声呢喃",
+    "description": "声音轻得几乎只有自己听得见，像是在对自己说又像是在对风说",
+    "categories": ["affectionate"]
+  },
+  {
+    "name": "执手相看",
+    "description": "握着对方的手，声音低沉而哑，每个字都像从心窝里掏出来",
+    "categories": ["affectionate"]
+  },
+  {
+    "name": "临别赠言",
+    "description": "语速放慢，每个字都拖得很长，把千言万语压进最后这几句话里",
+    "categories": ["affectionate"]
+  },
+  {
+    "name": "掷地有声",
+    "description": "声音洪亮坚定，每个字都像是钉子敲下去，不容置疑",
+    "categories": ["intense"]
+  },
+  {
+    "name": "咬牙切齿",
+    "description": "牙缝里挤出来的话，每个音节都在往外蹦，克制不住的愤怒",
+    "categories": ["intense"]
+  },
+  {
+    "name": "歇斯底里",
+    "description": "嗓子破音，声量忽大忽小，疯狂地喊叫或大笑，完全失控",
+    "categories": ["intense"]
+  },
+  {
+    "name": "断喝",
+    "description": "突然一声暴喝，声音如炸雷在耳边爆开，震得人耳膜嗡嗡作响",
+    "categories": ["intense"]
+  },
+  {
+    "name": "怒斥",
+    "description": "音量猛然拔高，每个字都带着火气往外喷，劈头盖脸砸向对方",
+    "categories": ["intense"]
+  },
+  {
+    "name": "油嘴滑舌",
+    "description": "语调活泼跳跃，一句接一句，尾音俏皮地上扬",
+    "categories": ["humorous"]
+  },
+  {
+    "name": "一本正经地胡说",
+    "description": "表情严肃，说话语气极其认真，但说的内容荒诞不经",
+    "categories": ["humorous"]
+  },
+  {
+    "name": "似笑非笑",
+    "description": "说话时嘴角似翘非翘，让人分不清他是在开玩笑还是在认真",
+    "categories": ["humorous"]
+  },
+  {
+    "name": "有气无力",
+    "description": "声音沙哑低沉，尾音往下掉，像用尽了全身力气在讲",
+    "categories": ["weary"]
+  },
+  {
+    "name": "淡漠疏离",
+    "description": "语气平淡如水，没有任何情绪起伏，对方说什么都只是轻轻嗯一声",
+    "categories": ["weary"]
+  },
+  {
+    "name": "悲凉独白",
+    "description": "声音空旷而缓慢，像是对着虚空倾诉，字里行间满是苍凉",
+    "categories": ["sorrowful"]
+  },
+  {
+    "name": "笑着流泪的语气",
+    "description": "声音笑着但发抖，笑着笑着就哽咽了，悲喜交织的矛盾语气",
+    "categories": ["sorrowful"]
+  },
+  {
+    "name": "断肠之语",
+    "description": "每个字都在发抖，气若游丝，话没说完泪已先流，闻者心碎",
+    "categories": ["sorrowful"]
+  },
+  {
+    "name": "不怒自威的提醒",
+    "description": "语气平静但字字带着分量，不需要提高音量就能让人乖乖听话",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "发号施令",
+    "description": "语气短促有力，不容商量，每个指令都像一道命令",
+    "categories": ["authoritative"]
+  },
+  {
+    "name": "娇声细语",
+    "description": "声音又软又糯，每个字尾音都往上勾，听得人骨头都要酥了",
+    "categories": ["coquettish"]
+  },
+  {
+    "name": "嗲声嗲气",
+    "description": "嗓音故意拖得又长又甜，带着撒娇的尾音，让人无法拒绝",
+    "categories": ["coquettish"]
+  },
+  {
+    "name": "软语温言",
+    "description": "声音轻柔得像棉花，每句话都裹着蜜，暖到人心坎里去",
+    "categories": ["coquettish"]
+  },
+  {
+    "name": "莺声燕语",
+    "description": "嗓音清脆悦耳如黄莺出谷，说话时自带一种让人沉醉的韵律感",
+    "categories": ["coquettish"]
+  },
+  {
+    "name": "娇嗔",
+    "description": "说话时故意带着三分气恼七分撒娇，语气带着轻轻的\"哼\"和微微的威胁",
+    "categories": ["coquettish"]
+  },
+  {
+    "name": "豪气干云",
+    "description": "声如洪钟气贯长虹，音量充沛，每个字都像在向天下宣告",
+    "categories": ["heroic"]
+  },
+  {
+    "name": "声如洪钟",
+    "description": "嗓门极大但中气十足，不刺耳却有穿透力，一开口四座皆惊",
+    "categories": ["heroic"]
+  },
+  {
+    "name": "气吞山河",
+    "description": "语气磅礴大气，说话时胸中自有千军万马，每个字都有吞吐天地的气魄",
+    "categories": ["heroic"]
+  },
+  {
+    "name": "仰天长啸",
+    "description": "不是说话而是从胸腔爆出的长啸，悲壮或豪迈的情感在啸声中倾泻而出",
+    "categories": ["heroic"]
+  },
+  {
+    "name": "畅快大笑",
+    "description": "笑声爽朗不羁，边笑边说，语气里是藏不住的快意恩仇",
+    "categories": ["heroic"]
+  }
+]

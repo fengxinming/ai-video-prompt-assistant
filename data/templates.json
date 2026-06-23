@@ -1,0 +1,42 @@
+[
+  {
+    "name": "SEO优化提示词",
+    "description": "用于生成SEO友好的文章内容",
+    "filePath": "data/templates/seo-optimization.txt",
+    "categories": [
+      "doubao"
+    ]
+  },
+  {
+    "name": "产品描述生成器",
+    "description": "根据产品信息生成吸引人的产品描述",
+    "filePath": "data/templates/product-description.txt",
+    "categories": [
+      "jimeng",
+      "doubao"
+    ]
+  },
+  {
+    "name": "邮件回复模板",
+    "description": "快速生成专业的邮件回复",
+    "filePath": "data/templates/email-reply.txt"
+  },
+  {
+    "name": "代码注释生成器",
+    "description": "为代码自动生成注释",
+    "filePath": "data/templates/code-comment.txt",
+    "categories": [
+      "happyHorse"
+    ]
+  },
+  {
+    "name": "创意写作助手",
+    "description": "激发创意写作灵感",
+    "filePath": "data/templates/creative-writing.txt",
+    "categories": [
+      "jimeng",
+      "jianying",
+      "happyHorse"
+    ]
+  }
+]

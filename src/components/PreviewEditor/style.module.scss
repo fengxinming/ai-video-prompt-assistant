@@ -1,0 +1,38 @@
+.previewEditor {
+  // background-color: #f9fafb;
+  border-radius: $radius-lg;
+  border: 1px solid $color-gray-200;
+  min-height: 280px;
+  padding: 16px;
+}
+
+.editable {
+  min-height: 248px;
+  outline: none;
+}
+
+.placeholder {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+  font-weight: 500;
+}
+
+.placeholderUnmodified {
+  background-color: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+}
+
+.placeholderModified {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  font-weight: 600;
+}
+
+.placeholder:hover {
+  opacity: 0.8;
+}

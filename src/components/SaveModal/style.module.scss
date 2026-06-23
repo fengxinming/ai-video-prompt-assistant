@@ -1,0 +1,15 @@
+.modalForm {
+  :global(.ant-form-item) {
+    margin-bottom: 16px;
+  }
+  :global(.ant-form-item:last-child) {
+    margin-bottom: 0;
+  }
+}
+
+.contentPreview {
+  :global(.ant-input) {
+    font-family: $font-family-mono;
+    font-size: 13px;
+  }
+}

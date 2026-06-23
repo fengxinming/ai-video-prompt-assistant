@@ -1,0 +1,242 @@
+[
+  {
+    "name": "慢条斯理点烟",
+    "description": "从烟盒里敲出一根，慢慢衔在嘴上，啪地打着火机，火光映在脸上",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "潇洒抛接打火机",
+    "description": "把打火机在指尖翻转抛接，玩世不恭的节奏",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "摘下墨镜",
+    "description": "两根手指捏住镜腿，缓缓摘下，露出锐利的眼神",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "用大拇指擦嘴角",
+    "description": "打架后受了伤，大拇指慢慢擦过嘴角的血渍，嘴角还挂着一丝笑",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "对着镜子整理衣领",
+    "description": "站在镜子前，双手拉平衬衫衣领，调整领带，冷静得不像自己",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "揭开面纱",
+    "description": "指尖轻轻捏住面纱一角，缓慢揭开，露出藏在后面的惊世容颜",
+    "categories": ["iconic"]
+  },
+  {
+    "name": "推门而入",
+    "description": "一把推开双扇门，大步流星走进来，全场目光都聚过来",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "翻身跃过栏杆",
+    "description": "单手撑住栏杆或车头，纵身一跃翻过，落地干脆利落",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "缓步走下楼梯",
+    "description": "从台阶上一级一级往下走，每一步都不急不缓，气场压人",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "策马而来",
+    "description": "远远听见急促的马蹄声，一人一马从远处疾驰而来，勒缰昂首停下",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "掀帘而入",
+    "description": "单手掀开门帘或竹帘，低头迈过门槛，身后的帘子轻轻落回原位",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "从天而降",
+    "description": "从高处飘然落下，衣袍翻飞猎猎作响，脚尖先着地，悄无声息",
+    "categories": ["entrance"]
+  },
+  {
+    "name": "拔枪",
+    "description": "从怀里或腰间迅速抽出枪，手臂伸直，眼神冷峻",
+    "categories": ["gunfight"]
+  },
+  {
+    "name": "双枪齐射",
+    "description": "两只手各持一把枪，身体转圈或滑步中同时开火",
+    "categories": ["gunfight"]
+  },
+  {
+    "name": "飞身扑倒",
+    "description": "纵身一跃扑到掩体后或扑倒同伴，动作快如闪电",
+    "categories": ["gunfight"]
+  },
+  {
+    "name": "换弹夹",
+    "description": "单手卸下空弹夹，另一只手从腰间摸出新的，啪地塞入，一气呵成",
+    "categories": ["gunfight"]
+  },
+  {
+    "name": "捏碎酒杯",
+    "description": "怒火上涌时五指用力，手中酒杯应声而碎，碎片刺入手掌",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "猛地拍桌",
+    "description": "一掌重重拍在桌面上，桌上的东西都跳了起来",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "紧紧拥抱",
+    "description": "大步上前一把将对方搂入怀中，手臂收得很紧",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "弹指震飞暗器",
+    "description": "手指一弹，内力激射而出，将飞来的暗器远远震开，动作从容不迫",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "一把攥住对方手腕",
+    "description": "迅猛地伸手攥住对方的手腕，目光灼灼，力道大得让对方无法挣脱",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "仰天悲啸",
+    "description": "双膝跪地，仰头朝天发出撕心裂肺的长啸，回声在山谷间久久不散",
+    "categories": ["emotional"]
+  },
+  {
+    "name": "轻轻抚摸对方脸颊",
+    "description": "伸出手指，轻柔地划过对方的脸颊，眼神温柔如水",
+    "categories": ["tender"]
+  },
+  {
+    "name": "为对方披上外套",
+    "description": "脱下自己的外套，小心地披在对方肩上，动作克制而深情",
+    "categories": ["tender"]
+  },
+  {
+    "name": "默默点起一支烟递过去",
+    "description": "自己先吸一口点着，然后默默将烟递给身旁的人，一句话不说",
+    "categories": ["tender"]
+  },
+  {
+    "name": "吹笛弄箫",
+    "description": "将笛或箫送到唇边，指尖轻按音孔，悠扬的曲声随风飘散，满目柔情",
+    "categories": ["tender"]
+  },
+  {
+    "name": "为对方系上披风",
+    "description": "走到对方身后，双手绕过脖颈，将披风带子仔细系好，动作用心而轻柔",
+    "categories": ["tender"]
+  },
+  {
+    "name": "转身丢下一句话就走",
+    "description": "扔下一句狠话或深情的话，头也不回地大步走远",
+    "categories": ["exit"]
+  },
+  {
+    "name": "雨中独自远去",
+    "description": "在大雨中低着头拖着脚步走远，雨水顺着脸颊往下淌",
+    "categories": ["exit"]
+  },
+  {
+    "name": "倒车镜中最后一眼",
+    "description": "坐进车里发动引擎，透过倒车镜投去最后一个眼神，然后驶离",
+    "categories": ["exit"]
+  },
+  {
+    "name": "策马远去",
+    "description": "翻身上马一抖缰绳，马嘶长鸣，一人一马在滚滚黄沙中绝尘而去",
+    "categories": ["exit"]
+  },
+  {
+    "name": "拔剑出鞘",
+    "description": "拇指一推剑格，寒光一闪，剑身出鞘带出清越的龙吟声，杀气四溢",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "挥剑如虹",
+    "description": "手腕一转剑光划出一道弧线，快得只在空气中留下一道白色残影",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "挽剑花",
+    "description": "剑尖在身前划出数朵剑花，手腕灵活翻转，剑光闪烁夺目令人眼花缭乱",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "还剑入鞘",
+    "description": "手一翻剑身精准地滑入鞘中，铛的一声脆响，干脆利落不带一丝拖泥带水",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "剑气纵横",
+    "description": "内力灌注剑身，劈出一道无形剑气，所过之处空气都在震颤割裂",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "剑指咽喉",
+    "description": "剑尖稳稳停在对方咽喉前三寸，手臂纹丝不动，眼神冷峻地逼视",
+    "categories": ["swordsmanship"]
+  },
+  {
+    "name": "飞檐走壁",
+    "description": "脚尖在墙面或屋檐上连点几下，身体如飞燕般向上窜去，干脆利落",
+    "categories": ["qinggong"]
+  },
+  {
+    "name": "凌空翻转",
+    "description": "纵身一跃凌空翻身，衣袍在空中展开如鹰翅，稳稳落在高处",
+    "categories": ["qinggong"]
+  },
+  {
+    "name": "蜻蜓点水",
+    "description": "脚尖轻触水面荡开一圈涟漪，人已借力飘到对岸，水波尚在荡漾",
+    "categories": ["qinggong"]
+  },
+  {
+    "name": "踏叶而行",
+    "description": "踩着竹叶或树梢借力前行，身形快得只剩一道残影掠过，树叶沙沙作响",
+    "categories": ["qinggong"]
+  },
+  {
+    "name": "腾空飞踢",
+    "description": "助跑后发力跃起，身体在半空中旋转一周，一记飞踢直取目标",
+    "categories": ["qinggong"]
+  },
+  {
+    "name": "拱手行礼",
+    "description": "双手抱拳向前一拱，腰身微躬，不卑不亢的江湖标准礼节",
+    "categories": ["ritual"]
+  },
+  {
+    "name": "万福金安",
+    "description": "女子双手合拢置于腰侧，屈膝微蹲，低眉颔首行标准的万福礼",
+    "categories": ["ritual"]
+  },
+  {
+    "name": "跪地叩首",
+    "description": "双膝跪地额头触地，行三叩九拜大礼，虔诚而庄重",
+    "categories": ["ritual"]
+  },
+  {
+    "name": "敬酒",
+    "description": "双手端起酒杯，微微一倾以示敬对方，然后仰头一饮而尽，豪情万丈",
+    "categories": ["ritual"]
+  },
+  {
+    "name": "作揖辞别",
+    "description": "双手在胸前交叠一揖到底，身体微躬良久才直起，礼数周全地告别",
+    "categories": ["ritual"]
+  },
+  {
+    "name": "扶起跪者",
+    "description": "快步上前弯腰双手搀住对方双臂，轻轻使力将其扶起，动作间满是尊重",
+    "categories": ["ritual"]
+  }
+]

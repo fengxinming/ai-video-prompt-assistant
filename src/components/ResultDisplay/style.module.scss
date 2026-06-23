@@ -1,0 +1,30 @@
+.resultDisplay {
+  // background-color: #f9fafb;
+  border-radius: $radius-lg;
+  border: 1px solid $color-gray-200;
+  padding: 16px;
+  min-height: 160px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.charCount {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: $color-green;
+  text-align: right;
+}
+
+.resultContent {
+  font-family: $font-family-mono;
+  font-size: 14px;
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+.resultPlaceholder {
+  color: $color-gray-400;
+}

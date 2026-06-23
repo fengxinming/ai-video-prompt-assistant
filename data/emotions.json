@@ -1,0 +1,182 @@
+[
+  {
+    "name": "眉飞色舞",
+    "description": "眉毛扬起，眼神明亮，嘴角上扬带动整张脸的喜悦",
+    "categories": ["happy"]
+  },
+  {
+    "name": "开怀大笑",
+    "description": "嘴巴大张，眼睛眯成缝，笑声爽朗，身体随笑轻颤",
+    "categories": ["happy"]
+  },
+  {
+    "name": "得意洋洋",
+    "description": "下巴微抬，嘴角一边翘起，眼神里藏着几分自负",
+    "categories": ["happy"]
+  },
+  {
+    "name": "春风满面",
+    "description": "眼神温柔带光，两颊微红，嘴角自然上翘",
+    "categories": ["happy"]
+  },
+  {
+    "name": "嬉皮笑脸",
+    "description": "歪着头，挤眉弄眼，嘴巴咧到一个夸张的弧度",
+    "categories": ["happy"]
+  },
+  {
+    "name": "欢天喜地",
+    "description": "双手高举，眼睛睁大放光，表情夸张毫无保留的快乐",
+    "categories": ["happy"]
+  },
+  {
+    "name": "莞尔一笑",
+    "description": "嘴角轻抿不露齿，眼睛微弯如新月，含蓄而克制的古典闺秀式微笑",
+    "categories": ["happy"]
+  },
+  {
+    "name": "仰天长笑",
+    "description": "头向后仰，嘴巴大张，笑声从胸腔涌上来，侠客式的豪迈大笑",
+    "categories": ["happy"]
+  },
+  {
+    "name": "笑靥如花",
+    "description": "两颊酒窝深陷，眼睛弯成月牙，满面春风，如桃花在脸上绽放",
+    "categories": ["happy"]
+  },
+  {
+    "name": "暗然神伤",
+    "description": "目光低垂，嘴角微微下垂，整个人像泄了气的皮球",
+    "categories": ["sad"]
+  },
+  {
+    "name": "欲哭无泪",
+    "description": "眼眶泛红，嘴唇紧抿发抖，强忍泪水的压抑表情",
+    "categories": ["sad"]
+  },
+  {
+    "name": "怅然若失",
+    "description": "眼神放空，嘴巴微张却不动，呆呆地望着某个方向",
+    "categories": ["sad"]
+  },
+  {
+    "name": "泪眼朦胧",
+    "description": "泪水在眼眶打转，视线模糊，鼻翼轻颤",
+    "categories": ["sad"]
+  },
+  {
+    "name": "神色黯淡",
+    "description": "面部肌肉完全松弛，眼神无焦，整个人显得疲惫涣散",
+    "categories": ["sad"]
+  },
+  {
+    "name": "以泪洗面",
+    "description": "泪流不止，脸部肌肉抽搐，呼吸急促难以控制",
+    "categories": ["sad"]
+  },
+  {
+    "name": "梨花带雨",
+    "description": "泪水挂在苍白脸颊上，嘴唇颤抖，睫毛上沾着泪珠，哭得凄美动人",
+    "categories": ["sad"]
+  },
+  {
+    "name": "黯然销魂",
+    "description": "眼神完全失焦放空，面色灰白如死，嘴唇微张却一个字都吐不出来",
+    "categories": ["sad"]
+  },
+  {
+    "name": "凄然泪下",
+    "description": "眼泪无声地从眼角滑落，鼻翼轻轻抽动，嘴角止不住往下坠",
+    "categories": ["sad"]
+  },
+  {
+    "name": "肝肠寸断",
+    "description": "面部肌肉完全失控扭曲，眼泪鼻涕一齐流下，痛到极处的崩溃失态",
+    "categories": ["sad"]
+  },
+  {
+    "name": "怒目圆睁",
+    "description": "眼珠突出，眼白暴露增多，眉毛倒竖，呼吸急促",
+    "categories": ["angry"]
+  },
+  {
+    "name": "咬牙切齿",
+    "description": "牙关紧咬，腮帮肌肉鼓起，嘴角下拉，眼神凶狠",
+    "categories": ["angry"]
+  },
+  {
+    "name": "怒发冲冠",
+    "description": "脸色涨红，青筋暴起，眼神凌厉气势逼人",
+    "categories": ["angry"]
+  },
+  {
+    "name": "暴跳如雷",
+    "description": "面部扭曲，唾沫横飞，整个表情完全失控的狂怒",
+    "categories": ["angry"]
+  },
+  {
+    "name": "横眉冷对",
+    "description": "眉头紧锁，目光如刀，嘴角无情地抿成一条直线",
+    "categories": ["angry"]
+  },
+  {
+    "name": "柳眉倒竖",
+    "description": "两道柳叶眉高高扬起，杏眼瞪得溜圆，鼻翼扩张喷着粗重的气息",
+    "categories": ["angry"]
+  },
+  {
+    "name": "杏眼圆睁",
+    "description": "眼睛瞪大到极限露出大片眼白，嘴唇紧抿发白，脖颈上青筋都鼓了起来",
+    "categories": ["angry"]
+  },
+  {
+    "name": "横眉立目",
+    "description": "眉头拧成川字，眼睛直直地瞪着前方，牙关咬得咯咯作响",
+    "categories": ["angry"]
+  },
+  {
+    "name": "脸若冰霜",
+    "description": "面部完全无表情，眼神空洞冷漠，连眉毛都不动一下",
+    "categories": ["cold"]
+  },
+  {
+    "name": "冷眼旁观",
+    "description": "眼神斜睨，嘴角带着若有若无的讥讽，不露声色",
+    "categories": ["cold"]
+  },
+  {
+    "name": "阴鸷深沉",
+    "description": "眼睛半眯，目光从下方射出，嘴角微微下压，气场森冷",
+    "categories": ["cold"]
+  },
+  {
+    "name": "杀气凌厉",
+    "description": "眼神直勾勾盯着目标，面部肌肉紧绷，呼吸缓慢而沉重",
+    "categories": ["cold"]
+  },
+  {
+    "name": "不怒自威",
+    "description": "眼神平静但迫人，面无表情却不怒自威，压迫感十足",
+    "categories": ["cold"]
+  },
+  {
+    "name": "傲睨万物",
+    "description": "抬着下巴，眼睛半睁俯视，嘴角挂着一丝不屑的冷笑",
+    "categories": ["cold"]
+  },
+  {
+    "name": "面如寒铁",
+    "description": "脸色铁青不带丝毫温度，眼神像冰锥一样刺过来，冻得人不敢直视",
+    "categories": ["cold"]
+  },
+  {
+    "name": "目无余子",
+    "description": "眼睛平视前方仿佛旁若无物，嘴角下压，对所有人不屑一顾的冷酷",
+    "categories": ["cold"]
+  },
+  {
+    "name": "心如止水",
+    "description": "面部平静如古井，眼睛里没有一丝光亮，仿佛尘世间的事再也激不起波澜",
+    "categories": ["cold"]
+  }
+]
